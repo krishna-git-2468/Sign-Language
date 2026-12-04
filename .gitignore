@@ -1,0 +1,6 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+backend/model/best_saved_model/
+"@ | Set-Content -Encoding utf8 .gitignore

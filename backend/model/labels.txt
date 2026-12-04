@@ -1,0 +1,26 @@
+0: Angry
+1: Bored
+2: Confident
+3: Disappointed
+4: Excited
+5: Fine
+6: Frustrated
+7: Good
+8: Grateful
+9: Happy
+10: Kind
+11: Lonely
+12: Motivated
+13: Nervous
+14: Okay
+15: Optimistic
+16: Proud
+17: Relaxed
+18: Sad
+19: Tired
+20: Upset
+21: Vulnerable
+22: Worried
+23: Xenial (friendly)
+24: Yearning
+25: Zealous
